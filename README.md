@@ -32,3 +32,4 @@ CUDA_VISIBLE_DEVICES=0 bash test.sh \
   --output-dir test_outputs/seed_42
 ```
 
+The implementation is developed with reference to the codebase of *Specificity-Preserving Federated Learning for MR Image Reconstruction*.
